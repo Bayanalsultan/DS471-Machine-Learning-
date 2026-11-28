@@ -43,3 +43,30 @@ jupyter notebook breast_cancer_classification.ipynb
 The dataset is loaded with `sklearn.datasets.load_breast_cancer`, which contains the UCI Breast Cancer Wisconsin (Diagnostic) data,
 so no download is needed. All random seeds are fixed (`random_state=42`). The results in this repository were produced with the package
 versions in `requirements.txt`; other versions may change the last decimals of the neural network results.
+
+## Results (test set, 86 samples)
+
+The Neural Network was selected before test evaluation because it had the highest validation F1 score (0.9841).
+
+| Model | Accuracy | Precision | Recall | F1 | ROC AUC |
+|---|---|---|---|---|---|
+| Logistic Regression | 0.9884 | 1.0000 | 0.9688 | 0.9841 | 0.9983 |
+| Decision Tree | 0.9419 | 1.0000 | 0.8438 | 0.9153 | 0.9219 |
+| Neural Network | 0.9884 | 1.0000 | 0.9688 | 0.9841 | 0.9884 |
+
+Precision, recall and F1 treat *malignant* as the positive class. The test set is small, so differences of one sample
+(1.16 percentage points of accuracy) should not be treated as evidence that one model is better.
+
+## Team contributions
+
+| Team member | Contribution |
+|---|---|
+| Student 1: `<Bayan>` | Repository setup, README, requirements, data loading, quality checks, data splitting, EDA and preprocessing (notebook sections 1-5) |
+| Student 2: `<Samar>` | Logistic Regression and Decision Tree tuning with cross-validation (notebook section 6.1) |
+| Student 3: `<Atheer>` | Neural Network tuning, training and validation curves (notebook sections 6.2 and 7) |
+| Student 4: `<Sana>` | Validation comparison, final test evaluation, confusion matrices, ROC curves, summary (notebook sections 8-10) and final README |
+
+## References
+
+- Wolberg, W., Mangasarian, O. and Street, N. (1995). *Breast Cancer Wisconsin (Diagnostic)*. UCI Machine Learning Repository. https://doi.org/10.24432/C5DW2B
+- scikit-learn documentation: `load_breast_cancer`, `MLPClassifier`.
