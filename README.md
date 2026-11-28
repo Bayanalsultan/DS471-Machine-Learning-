@@ -61,10 +61,10 @@ Precision, recall and F1 treat *malignant* as the positive class. The test set i
 
 | Team member | Contribution |
 |---|---|
-| Student 1: `<Bayan>` | Repository setup, README, requirements, data loading, quality checks, data splitting, EDA and preprocessing (notebook sections 1-5) |
-| Student 2: `<Samar>` | Logistic Regression and Decision Tree tuning with cross-validation (notebook section 6.1) |
-| Student 3: `<Atheer>` | Neural Network tuning, training and validation curves (notebook sections 6.2 and 7) |
-| Student 4: `<Sana>` | Validation comparison, final test evaluation, confusion matrices, ROC curves, summary (notebook sections 8-10) and final README |
+| Bayan Alsultan | Repository setup, README, requirements, data loading, quality checks, data splitting, EDA and preprocessing (notebook sections 1-5) |
+| Samar Alasmari | Logistic Regression and Decision Tree tuning with cross-validation (notebook section 6.1) |
+| Atheer Alqithmi | Neural Network tuning, training and validation curves (notebook sections 6.2 and 7) |
+| Sana Alzahrah | Validation comparison, final test evaluation, confusion matrices, ROC curves, summary (notebook sections 8-10) and final README |
 
 ## References
 
