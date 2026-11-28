@@ -25,12 +25,12 @@ Three models are developed and compared: **Logistic Regression**, a **Decision T
 ├── breast_cancer_classification.ipynb   # complete workflow (run from top to bottom)
 ├── requirements.txt
 ├── README.md
-└── figures/                             # figures saved by the notebook
-    ├── eda.png
-    ├── features.png
-    ├── nn_curves.png
-    ├── confusion_matrices.png
-    └── roc.png
+├── eda.png
+├── features.png
+├── nn_curves.png
+├── confusion_matrices.png
+├── roc.png
+└── report/                              # final report (Word and PDF)
 ```
 
 ## How to run
