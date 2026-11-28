@@ -8,15 +8,15 @@ Three models are developed and compared: **Logistic Regression**, a **Decision T
 
 ## Workflow
 
-| Step | Content |
+| Stage | Content |
 |---|---|
-| 1 | Load the data, check quality (missing values, duplicates, invalid values) |
-| 2 | Stratified 70% / 15% / 15% split into training, validation and test sets |
-| 3 | Exploratory data analysis on the training set (class balance, correlations) |
-| 4 | Preprocessing decisions (outliers, scaling, encoding, feature engineering) |
-| 5 | Model tuning with 5-fold cross-validation (`GridSearchCV`, F1 score of the malignant class) |
-| 6 | Neural Network training and validation curves with early stopping |
-| 7 | Model selection on the validation set, then final evaluation on the test set |
+| Data loading and quality checks | Load the data, check quality (missing values, duplicates, invalid values) |
+| Data splitting | Stratified 70% / 15% / 15% split into training, validation and test sets |
+| Exploratory data analysis | EDA on the training set (class balance, correlations) |
+| Preprocessing | Decisions on outliers, scaling, encoding and feature engineering |
+| Model tuning | 5-fold cross-validation (`GridSearchCV`, F1 score of the malignant class) for Logistic Regression, Decision Tree and Neural Network |
+| Neural Network analysis | Training and validation curves with early stopping |
+| Model selection and final evaluation | Model selection on the validation set, then final evaluation on the test set (confusion matrices, ROC curves) |
 
 ## Repository structure
 
@@ -61,10 +61,10 @@ Precision, recall and F1 treat *malignant* as the positive class. The test set i
 
 | Team member | Contribution |
 |---|---|
-| Bayan Alsultan | Repository setup, README, requirements, data loading, quality checks, data splitting, EDA and preprocessing (notebook sections 1-5) |
-| Samar Alasmari | Logistic Regression and Decision Tree tuning with cross-validation (notebook section 6.1) |
-| Atheer Alqithmi | Neural Network tuning, training and validation curves (notebook sections 6.2 and 7) |
-| Sana Alzahrah | Validation comparison, final test evaluation, confusion matrices, ROC curves, summary (notebook sections 8-10) and final README |
+| Bayan Alsultan | Repository setup, README, requirements, data loading, quality checks, data splitting, EDA and preprocessing |
+| Samar Alasmari | Logistic Regression and Decision Tree tuning with 5-fold cross-validation |
+| Atheer Alqithmi | Neural Network tuning, training and validation curves |
+| Sana Alzahrah | Validation comparison, final test evaluation, confusion matrices, ROC curves, summary and final README |
 
 ## References
 
